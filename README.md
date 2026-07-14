@@ -24,8 +24,5 @@ This project presents an interactive Banking Dashboard developed using Power BI 
 Bank Customer Churn Dataset
 
 
-### Customer Analysis
-![Customer](images/customer-analysis.png)
-
 ## Author
 Harika Nama
